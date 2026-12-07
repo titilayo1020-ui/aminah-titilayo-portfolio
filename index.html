@@ -1,1 +1,499 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aminah Titilayo Okeowo's data analytics portfolio, featuring Excel, SQL, Power BI and Tableau projects.">
+  <title>Aminah Titilayo Okeowo | Data Analyst</title>
+
+  <style>
+    :root {
+      --navy: #172536;
+      --teal: #668b83;
+      --cream: #f8f8f5;
+      --white: #ffffff;
+      --text: #344253;
+      --muted: #748091;
+      --border: #e5e9e6;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: var(--teal);
+    }
+
+    .hero {
+      padding: 110px 0 100px;
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .eyebrow {
+      color: #a9c5bb;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.15;
+      max-width: 800px;
+      margin: 22px 0;
+    }
+
+    .hero p {
+      color: #d2dce2;
+      max-width: 620px;
+      font-size: 17px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 5px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background: #b9d1c8;
+      color: var(--navy);
+    }
+
+    .btn-outline {
+      border: 1px solid #9aabb8;
+      color: white;
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-label {
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: 32px;
+      margin: 10px 0 18px;
+    }
+
+    .intro {
+      max-width: 680px;
+      color: var(--muted);
+    }
+
+    .about-grid,
+    .project-grid,
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-top: 32px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 27px;
+    }
+
+    .card h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .skill {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 10px 17px;
+      font-size: 14px;
+    }
+
+    .project-card {
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .project-visual {
+      min-height: 170px;
+      background: #e7eeea;
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .project-content {
+      padding: 25px;
+    }
+
+    .tag {
+      display: inline-block;
+      margin: 12px 5px 0 0;
+      padding: 5px 10px;
+      background: #edf3ef;
+      color: #45685e;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+
+    .project-link {
+      display: inline-block;
+      color: var(--teal);
+      font-weight: 700;
+      margin-top: 16px;
+    }
+
+    .experience-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .contact {
+      background: var(--navy);
+      color: white;
+    }
+
+    .contact h2 {
+      color: white;
+    }
+
+    .contact p {
+      color: #d2dce2;
+      max-width: 600px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      margin-top: 25px;
+      color: #b9d1c8;
+    }
+
+    footer {
+      padding: 25px 0;
+      text-align: center;
+      background: #101c29;
+      color: #c3cdd5;
+      font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
+      nav {
+        align-items: flex-start;
+        padding: 18px 0;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .about-grid,
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="container">
+      <a href="#home" class="logo">AMINAH OKEOWO.</a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <p class="eyebrow">Data Analyst | Business Intelligence</p>
+
+        <h1>Turning data into meaningful insights.</h1>
+
+        <p>
+          Hello, I'm Aminah Titilayo Okeowo, a Computer Science
+          undergraduate passionate about data analysis, problem-solving
+          and transforming information into meaningful insights.
+        </p>
+
+        <div class="buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <p class="section-label">Get to know me</p>
+        <h2>About Me</h2>
+
+        <p class="intro">
+          I am a final-year Computer Science undergraduate at Fountain
+          University with practical experience in data analysis through
+          internships and a six-month SIWES programme.
+          I enjoy exploring datasets, identifying patterns and presenting
+          findings in a clear and understandable way.
+        </p>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3>My Background</h3>
+            <p>
+              My training and projects have given me practical exposure
+              to spreadsheet analysis, SQL querying, data preparation
+              and business intelligence dashboards.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>My Interests</h3>
+            <p>
+              Data analytics, business intelligence, research,
+              data visualisation and using evidence to support
+              informed decisions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <p class="section-label">What I work with</p>
+        <h2>Technical Skills</h2>
+
+        <p class="intro">
+          Tools and capabilities developed through academic work,
+          practical training and projects.
+        </p>
+
+        <div class="skills-grid">
+          <span class="skill">Microsoft Excel</span>
+          <span class="skill">SQL</span>
+          <span class="skill">MySQL</span>
+          <span class="skill">Microsoft SQL Server</span>
+          <span class="skill">Power BI</span>
+          <span class="skill">Tableau</span>
+          <span class="skill">Power Query</span>
+          <span class="skill">Data Cleaning</span>
+          <span class="skill">Data Preparation</span>
+          <span class="skill">Data Visualisation</span>
+          <span class="skill">Data Reporting</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <p class="section-label">Selected work</p>
+        <h2>My Projects</h2>
+
+        <p class="intro">
+          A selection of analytical projects demonstrating my
+          approach to working with data and communicating findings.
+        </p>
+
+        <div class="project-grid">
+
+          <article class="card project-card">
+            <div class="project-visual">PROJECT 01</div>
+            <div class="project-content">
+              <h3>Healthcare Billing and Admissions Analysis</h3>
+              <p>
+                An analysis of healthcare billing and hospital admissions
+                using Excel, SQL and Power BI. The project explored billing
+                by medical condition, admissions by type and condition,
+                and hospital admission patterns.
+              </p>
+              <span class="tag">Excel</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Power BI</span>
+              <p class="project-link">Project case study coming soon</p>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-visual">PROJECT 02</div>
+            <div class="project-content">
+              <h3>Student Performance Analysis</h3>
+              <p>
+                An Excel-based project exploring student academic
+                performance, study habits and performance trends
+                through spreadsheet analysis and visualisation.
+              </p>
+              <span class="tag">Microsoft Excel</span>
+              <p class="project-link">Project case study coming soon</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <p class="section-label">My journey</p>
+        <h2>Experience & Education</h2>
+
+        <div class="experience-grid">
+          <div class="card">
+            <h3>Data Analysis Intern / SIWES Trainee</h3>
+            <p><strong>New Horizons Training Center</strong> | 2026</p>
+            <p>
+              Six-month practical training covering Excel, Power BI,
+              Tableau and SQL. Worked on data preparation, dashboard
+              development, database querying and a healthcare analytics
+              capstone project.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Data Analysis Intern</h3>
+            <p><strong>Pleeth Technologies</strong> | 2025</p>
+            <p>
+              Gained foundational practical experience in Excel,
+              SQL and database management through data analysis
+              exercises.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>BSc Computer Science</h3>
+            <p><strong>Fountain University</strong> | 2023–2027</p>
+            <p>
+              Final-year undergraduate. Current CGPA: 4.37/5.00
+              (Second Class Upper).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="section-label">Let's connect</p>
+        <h2>Have an opportunity or a project in mind?</h2>
+
+        <p>
+          I am interested in opportunities to learn, contribute
+          and grow in data analytics and business intelligence.
+          Feel free to reach out.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:aminahokeowo08@gmail.com">Email Me</a>
+          <a href="https://www.linkedin.com/in/aminah-titilayo-okeowo/"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/titilayo1020-ui"
+             target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Aminah Titilayo Okeowo. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
